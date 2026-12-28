@@ -2,7 +2,7 @@
 
 An interactive website about predicting when a desalination filter will fail.
 
-**Live site:** https://likesquid6984.github.io/tests/
+**Live site:** https://ridamaggarwal.github.io/tests/
 
 It explains how a polyamide reverse-osmosis membrane works, shows how chlorine
 and high-pressure compaction damage it, and includes a membrane health predictor
